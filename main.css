@@ -1,0 +1,105 @@
+body {
+	font-family:Montserrat;
+	margin:0px;
+	padding:0px;
+	background-color: #e6f9fc;
+}
+
+.banner {
+	background-color: #008297;
+	width:100%;
+	display:inline-block;
+}
+#bannlogo{
+	min-width:7%;
+	max-width:20%;
+	width:7%;
+	float:left;
+}
+
+#banntext{
+	float:right;
+	font-size:200%;
+	color:white;
+	width:93%;
+}
+/*Trennung Banner */
+.art {
+	
+	width:80%;
+	margin-left:10%;
+	margin-right:10%;}
+.artint {
+	text-align:center;
+	overflow:hide;
+	font-size:125%;
+}
+.artsel {
+	background-color: #e4eeed;
+	width:100%;
+	display:inline-block;
+}
+.artsela {
+	text-decoration:none;
+	color:black;
+}
+.artselvkf {
+	background-color:#C8DCDA;
+	display:inline-block;
+	float:left;
+	width:28%;
+	margin:2.5%;
+	border: solid gray 1px;
+	text-align:center;
+	text-decoration:none;
+}
+.artselfachinf {
+	background-color:#C8DCDA;
+	display:inline-block;
+	float:;
+	width:27%;
+	margin:2.5%;
+	border: solid gray 1px;
+	text-align:center;
+	text-decoration:none;
+}
+.artselselbst {
+	background-color:#C8DCDA;
+	display:inline-block;
+	float:right;
+	width:28%;
+	margin:2.5%;
+	border: solid gray 1px;
+	text-align:center;
+	text-decoration:none;
+}
+.artselvkf:hover {
+	background-color:#ADCCC8;
+	display:inline-block;
+	float:left;
+	width:30%;
+	margin:1.5%;
+	border: solid gray 1px;
+	text-align:center;
+	text-decoration:none;
+}
+.artselfachinf:hover {
+	background-color:#ADCCC8;
+	display:inline-block;
+	float:;
+	width:30%;
+	margin:1.5%;
+	border: solid gray 1px;
+	text-align:center;
+	text-decoration:none;
+}
+.artselselbst:hover {
+	background-color:#ADCCC8;
+	display:inline-block;
+	float:right;
+	width:30%;
+	margin:1.5%;
+	border: solid gray 1px;
+	text-align:center;
+	text-decoration:none;
+}

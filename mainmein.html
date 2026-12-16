@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Das Praktikum bei der VKF Renzel</title>
+		<link rel="stylesheet" href="mainmein.css">
+		<link rel="icon" type="image/x-icon" href="logo.png">
+	</head> 
+	<body>
+		<div class="banner">
+			<a href ="https://www.vkf-renzel.de/"><img id="bannlogo" src="logo.png"></a>
+			<p id="banntext"><strong>Das Praktikum bei der VKF Renzel - Fachinformatiker | Anwendungsentwicklung</strong></p>
+			<a href ="main.html"><img id="bannzur" src="pfeil.png"></a>
+			<p id="oben">
+		</div>
+		<!-- Banner Trenn -->
+		<div class="art">
+			<p class="uber">Mein Praktikum an und für sich</p>
+			<p class="artuntuber">Dies war mein erstes zweiwöchiges Praktikum. Wie es ablief ist hier zu erfahren.</p>
+			<br>
+			<p class="artuntuber">Die Einführung in die Firma</p>
+			<p class="arttext">Nachdem ich mich bei der VKF-Renzel online per E-mail auf eine Stelle als Praktikant beworben hatte, und auch angenommen wurde, ging es für mich ab nach Isselburg-Heelen ins Industriegebiet. Am Empfang wurde ich von dem Abteilungsleiter Christian abgeholt und an mein Arbeitsplatz geführt. Die VKF Renzel hatte mir äußerst freundlicherweise einen eigenen Schreibtisch mir einem Rechner und 2 Monitoren zur Verfügung gestellt. Der Bereich in dem Ich arbeiten sollte war die Renzel Agentur, ein kleines ca. 10 Mann starkes Team, welches sich um den online-shop der Firma kümmerte.</p>
+			<p class="artuntuber">Die Tätigkeiten als Praktikant</p>
+			<p class="arttext">Da der gesamte Online-Shop ein so komplexes Thema ist ,dass man es nahezu unmöglich in zwei Wochen erlernen könnte. Daher gab mir mein Aufseher für die zwei Wochen den Arbeitsauftrag die Grundsätzte eines online-shops zu verstehen. Dazu wurde mit ein Online-lerntool zur Verfügung gestellt, mit dem sich wunderbar arbeiten ließ.</p>
+			<p class="artuntuber">Die Grundfunktion einer Website</p>
+			<p class="arttext">Eine Website besteht im Grunde genommen aus 4 Teilen ; Dem Inhalt (HTML), dem Aussehen (CSS) , der Funktion (JS), und dem Austausch mit Servern (PHP)<br><br>Der Inhalt (HTML)<br>Die HyperTextMarkupLanguage ist der Grundsatz jeder Website. In ihr Steht Text, wie dieser hier, sowie Links, Bilder , Zeilenumbrüche, etc. Außerdem verweist sie auf andere Elemente einer Website wie z.B. die :<br><br>Das Aussehen (CSS)<br>Das CascadingStyleSheet ist dafür da, einer Website ihr Aussehen zu verleihen. Z.B. ist die Schriftart, die Farbe, der Rand und die verschiedenen Größen der Element in diesem festgelgt.<br><br>Die Funktion (JS)<br>Der JavaScript sorgt dafür, dass in einer Website logik implementiert wird. Sie funktioniert ähnlich wie ander Programmiersprachen wie z.B. Java (Ja, das sind 2 verschiedene Sachen), Python oder die C-Familie.<br><br>Die Vernetzung (PHP)<br> Der Hypertext Preprocessor sorgt dafür, dass sich Computer über das Internet zu Servern oder Datanbanken verbinden. Sie kann außerdem genutz werden um einige der Features von HTML, CSS oder JS zu verwenden.<br><br>Wenn eine Website nur auf einem PC läuft, spricht man von einer Lokalen Seite. Diese benötigt nichts weiter als ein paar Zeilen Code. Wenn eine Website auf einem Server läuft, aber man nicht mit diesem Server interagieren kann, sondern nur die Website von ihm bekommt (z.B. bei online-Zeitungen), ist dies eine Statische Webseite, da der Nutzer meistens nichts veränden Kann. Wenn eine Website den Nutzer online Interagieren Lässt ist eine 'normale' Webseite vorliegend. Diese Seiten benutzen php. Beispiele dafür sind z.B. facebook, Youtube, Instagram etc.</p>
+			<img class="artimg" src="sprachen.png">
+			<p class="artuntuber">Der Alltag als Praktikan im Büro</p>
+			<p class="arttext">Also hab ich dann losgelegt. Dank dem Informatikunterricht hatte ich Basiskenntnisse von HTML, JS und CSS. Jedoch war php völliges Neuland für mich. Daher habe ich also Angefangen wie ein Methkannickel all das Wissen der Sprachen zu erlernen. Und langsam aber sicher wurde ich vertraut. Es lief in etwa so ab, dass ich mich die ersten 4 Tage fortgebildet habe, um dann die Restliche Zeit zu entwickeln.Den typischen Ablauf werde ich anhand meines letzten Werkes erläutern: Online-Blackjack. Dieses Projekt fällt unter die Kategeorie der statischen Websites, sie verwendet keinen Server mit dem der PC kommuniziert, daher auch kein PHP-code.<br> Als erstes benötigt man eine Idee : Blackjack , spielbar im Browser. Dann Setzt man sich mit seinem Kenntinisstand an den Lösungsansatz. Dabei ist wichtig zu erwähnen dass Theorethisch alles möglich ist, aber die praktische Umsetzung deutlich 'Lustiger' ist. Beim Blackjack hatte ich den Ansatz mir alle Karten als Bild zu downloaden, und dann die Richtigen Karten anzeigen zu lassen. Dann wird erst einmal die HTML-Grundstrucktur erschaffen : </p>
+			<img class="artimg" src="html1.png">
+			<p class="artimg">Ein Teil des HTML-Codes</p>
+			<p class="arttext">Hier werden erst im so genanntem "Head" faktoren wie der Name und die Verlinkung zu JS und CSS festgelegt. Dann im "BODY" geht es weiter mit den Elementen der Seite, zum Beispiel Klassen (z.10 : div class), Ausgaben aus dem JS-Code (z.11: p id="geldout") imd auch die Ausgabe von Karten in Form von Bildern (z.14 : img id=ka1 src="" width = "1%").<br><br>Weiter ging es mit einem eher simplem Teil : Dem CSS Code. In diesem wurden Sachen wie der Stylishe Hintergrund, die Anordnung der Karten und das Erscheinungsbild von Klassen festgelegt.</p>
+			<img class="artimg" src="css1.png">
+			<p class="artimg"> Ein Typischer CSS-Code</p>
+			<p class="arttext">Nun kommt der lustigste aber auch am meistem Spaß machende Teil : Der Java-Script Code. Hier geschieht die wahre Magie ; die Logik hinter allem. Dieser Code ist bei (vergleichsweise) komplexen Anwendungen wie Blackjack einigermaßen lang, locker bis zu 500 Zeilen an Logik. JS arbeitet mit Variabeln, Funktionen, IF-Statements (Bedingte Funktionen) und vielen weiteren durchaus Spaß bereitenden Komponenten.</p>
+			<img class="artimg" src="js1.png">
+			<p class="artimg">Ein vergl. simpler JS-Code in seinem natürlichem Habitat</p>
+			<p class="arttext">Auf diesen Code so einzugehen, dass er verständlich für den Laien ist, würde zu viel Zeit in Anspruch nehmen, daher rate ich einfach sich diesen Code ins Deutsche zu übersetzen. Aus <br>"Else if {abschnitt===4 { document.getElementByID("Geldout") ..." (Z.196)<br> kann man dann 'einfach' lesen : <br>"ansonsten falls {der Abschnitt 4 ist } : vom Dokument nehme das Element von der ID "Geldraus"..."<br>
+			<p class="artuntuber">Fazit</p>
+			<p class="arttext">Dieses Prozedere ging eben für zwei Wochen.Ich habe noch viele Weiter das Herz erwärmende Projekte zusammengebastelt. Es war eigentlich recht schön, nur auf dauer etwas monoton. Allerdings war der Betrieb, die VKF-Renzel oberste Klasse, ich konnte mich nicht beklagen. Daher würde ich diesen Betrieb immer weiter Empfehlen. Vielen Dank an die VKF-Renzel.</p>
+			<a class="oben" href="#oben">Zurück nach Oben</a>
+		</div>
+	</body>
+</html>
